@@ -1,6 +1,6 @@
 import Foundation
 import PDFKit
-import Vision
+@preconcurrency import Vision
 
 class DocumentParserService {
     static let shared = DocumentParserService()
@@ -17,8 +17,9 @@ class DocumentParserService {
         
         for pageIndex in 0..<pageCount {
             if let page = pdfDocument.page(at: pageIndex) {
-                if let pageText = page.string {
-                    fullText += pageText + "\n\n"
+                let pageText = page.string
+                if let text = pageText {
+                    fullText += text + "\n\n"
                 }
                 
                 if pageText?.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ?? true {
@@ -90,41 +91,34 @@ class DocumentParserService {
     }
     
     private func performOCR(on page: PDFPage) async throws -> String {
-        guard let pageImage = page.thumbnail(of: NSSize(width: 1000, height: 1400), for: .mediaBox) as? NSImage else {
-            return ""
-        }
+        let pageImage = page.thumbnail(of: NSSize(width: 1000, height: 1400), for: .mediaBox)
         
         guard let cgImage = pageImage.cgImage(forProposedRect: nil, context: nil, hints: nil) else {
             return ""
         }
         
+        let request = VNRecognizeTextRequest()
+        request.recognitionLevel = .accurate
+        request.recognitionLanguages = ["zh-Hans", "en-US"]
+        request.usesLanguageCorrection = true
+        
+        let handler = VNImageRequestHandler(cgImage: cgImage, options: [:])
+        
         return try await withCheckedThrowingContinuation { continuation in
-            let request = VNRecognizeTextRequest { request, error in
-                if let error = error {
-                    continuation.resume(throwing: error)
-                    return
-                }
-                
-                guard let observations = request.results as? [VNRecognizedTextObservation] else {
-                    continuation.resume(returning: "")
-                    return
-                }
-                
-                let text = observations.compactMap { observation in
-                    observation.topCandidates(1).first?.string
-                }.joined(separator: "\n")
-                
-                continuation.resume(returning: text)
-            }
-            
-            request.recognitionLevel = .accurate
-            request.recognitionLanguages = ["zh-Hans", "en-US"]
-            request.usesLanguageCorrection = true
-            
-            let handler = VNImageRequestHandler(cgImage: cgImage, options: [:])
             DispatchQueue.global(qos: .userInitiated).async {
                 do {
                     try handler.perform([request])
+                    
+                    guard let observations = request.results as? [VNRecognizedTextObservation] else {
+                        continuation.resume(returning: "")
+                        return
+                    }
+                    
+                    let text = observations.compactMap { observation in
+                        observation.topCandidates(1).first?.string
+                    }.joined(separator: "\n")
+                    
+                    continuation.resume(returning: text)
                 } catch {
                     continuation.resume(throwing: error)
                 }

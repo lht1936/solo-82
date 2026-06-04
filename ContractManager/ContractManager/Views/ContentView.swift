@@ -152,7 +152,19 @@ struct ContractListView: View {
     var body: some View {
         List(selection: $selectedContract) {
             if contracts.isEmpty {
-                ContentUnavailableView("暂无合同", systemImage: "doc.text", description: Text("点击「导入合同」开始添加"))
+                VStack(spacing: 12) {
+                    Spacer()
+                    Image(systemName: "doc.text")
+                        .font(.system(size: 50))
+                        .foregroundColor(.secondary)
+                    Text("暂无合同")
+                        .font(.title)
+                        .fontWeight(.semibold)
+                    Text("点击「导入合同」开始添加")
+                        .foregroundColor(.secondary)
+                    Spacer()
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
                 ForEach(contracts, id: \.self) { contract in
                     ContractRowView(contract: contract)

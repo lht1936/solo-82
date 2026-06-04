@@ -46,7 +46,6 @@ struct NewProjectView: View {
                 }
             }
             .navigationTitle("新建项目")
-            .navigationBarTitleDisplayMode(.inline)
         }
         .frame(width: 500, height: 350)
     }

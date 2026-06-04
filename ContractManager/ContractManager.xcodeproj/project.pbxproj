@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C27D919F2E17861785D92C /* ContractManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11FF16DFE1D05DADC9B45FDC /* ContractManagerApp.swift */; };
+		011D6CC0D60084C2FAEEF8AC /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0C975DFF0F1F2DC674780C /* PersistenceController.swift */; };
+		013ABC429286E408FECB8CC6 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E8AB4A202AE70FA5BC0C670D /* PDFKit.framework */; };
+		1F112ED1516BF025DCA05116 /* ContractDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F6977D8356E912FACF5657 /* ContractDetailView.swift */; };
+		26EB536488A5093867D5A07F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAEEE85FE34CD45AD8434813 /* ContentView.swift */; };
+		26ECF4B4C37E28A588E6A63E /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B34030C64894F95DF5EAF827 /* UserNotifications.framework */; };
+		42E60A38B95665B3C3B9E554 /* Project+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6DE41AA51EBB85F9C38D072 /* Project+CoreDataClass.swift */; };
+		489E6854144962A0962B2DF5 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4743222DDFD6A37D3A46E68F /* Security.framework */; };
+		4D857C30A2D4DEA8A884AE21 /* FileStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6621FCD56C3E1B201E952449 /* FileStorageService.swift */; };
+		54EFBC83C8622CB78223C682 /* Contract+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63133DEDCC1EF010FEBBAEC3 /* Contract+CoreDataClass.swift */; };
+		A867551F245FCDDC32D3F6B7 /* ContractModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 054656F963430B11383A52E2 /* ContractModel.xcdatamodeld */; };
+		AA97D4031B455D703554D122 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8446546769E89BEB6B272D62 /* ReminderService.swift */; };
+		AF1C9C1F5B2FC65AA945980E /* ContractInfoExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79DCCC8ECBC903B195B7D0BE /* ContractInfoExtractor.swift */; };
+		C1B013D2421417D00CCFA39B /* ImportContractView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BC79D862CDBCD73BDD39F1F /* ImportContractView.swift */; };
+		C90B47EEC894CDFACD6FBC53 /* EncryptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC62106BEAB7DBBC5C716DC9 /* EncryptionService.swift */; };
+		DBF1CE4C0B06F41F4A62260A /* CryptoKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 217EBB1A5DB5C73D854AD45C /* CryptoKit.framework */; };
+		DC63FD25D0B70858C3AE7F3B /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FC4B2F2E846D4E1972CCDE6 /* CoreData.framework */; };
+		EA2377ABB5B0D8B84B5ACC0B /* DocumentParserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DFB9F6D38645AE309EC8E88 /* DocumentParserService.swift */; };
+		EE759E45F97D981C4DD01DF2 /* NewProjectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9560590E0DABD8724ECC196 /* NewProjectView.swift */; };
+		FE39ED98DD6B4FAB556F6F40 /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 677B0C7947BAAEF6A2286718 /* Vision.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09F6977D8356E912FACF5657 /* ContractDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContractDetailView.swift; sourceTree = "<group>"; };
+		11FF16DFE1D05DADC9B45FDC /* ContractManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContractManagerApp.swift; sourceTree = "<group>"; };
+		1361946953E585CB70E1C75D /* ContractManager.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ContractManager.entitlements; sourceTree = "<group>"; };
+		1BC79D862CDBCD73BDD39F1F /* ImportContractView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportContractView.swift; sourceTree = "<group>"; };
+		217EBB1A5DB5C73D854AD45C /* CryptoKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CryptoKit.framework; path = System/Library/Frameworks/CryptoKit.framework; sourceTree = SDKROOT; };
+		2DFB9F6D38645AE309EC8E88 /* DocumentParserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentParserService.swift; sourceTree = "<group>"; };
+		3FC4B2F2E846D4E1972CCDE6 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		4743222DDFD6A37D3A46E68F /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		4C0C975DFF0F1F2DC674780C /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		577F4EB1C347375C0BB33CE5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		63133DEDCC1EF010FEBBAEC3 /* Contract+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Contract+CoreDataClass.swift"; sourceTree = "<group>"; };
+		6621FCD56C3E1B201E952449 /* FileStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStorageService.swift; sourceTree = "<group>"; };
+		677B0C7947BAAEF6A2286718 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		79DCCC8ECBC903B195B7D0BE /* ContractInfoExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContractInfoExtractor.swift; sourceTree = "<group>"; };
+		8446546769E89BEB6B272D62 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		8AF41907C370FC39A91794AC /* ContractManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ContractManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97987B18FFC4F431742F88E0 /* ContractModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ContractModel.xcdatamodel; sourceTree = "<group>"; };
+		B34030C64894F95DF5EAF827 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		B9560590E0DABD8724ECC196 /* NewProjectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewProjectView.swift; sourceTree = "<group>"; };
+		DAEEE85FE34CD45AD8434813 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DC62106BEAB7DBBC5C716DC9 /* EncryptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptionService.swift; sourceTree = "<group>"; };
+		E8AB4A202AE70FA5BC0C670D /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		F6DE41AA51EBB85F9C38D072 /* Project+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Project+CoreDataClass.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E24F51D837A2389FBCD14C4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				013ABC429286E408FECB8CC6 /* PDFKit.framework in Frameworks */,
+				FE39ED98DD6B4FAB556F6F40 /* Vision.framework in Frameworks */,
+				26ECF4B4C37E28A588E6A63E /* UserNotifications.framework in Frameworks */,
+				DC63FD25D0B70858C3AE7F3B /* CoreData.framework in Frameworks */,
+				489E6854144962A0962B2DF5 /* Security.framework in Frameworks */,
+				DBF1CE4C0B06F41F4A62260A /* CryptoKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1ECE8B9652A616374F237CA8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3FC4B2F2E846D4E1972CCDE6 /* CoreData.framework */,
+				217EBB1A5DB5C73D854AD45C /* CryptoKit.framework */,
+				E8AB4A202AE70FA5BC0C670D /* PDFKit.framework */,
+				4743222DDFD6A37D3A46E68F /* Security.framework */,
+				B34030C64894F95DF5EAF827 /* UserNotifications.framework */,
+				677B0C7947BAAEF6A2286718 /* Vision.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		54C16F1A677142B8DE58A028 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8AF41907C370FC39A91794AC /* ContractManager.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7066178BE483817D1F9B956F /* ContractManager */ = {
+			isa = PBXGroup;
+			children = (
+				11FF16DFE1D05DADC9B45FDC /* ContractManagerApp.swift */,
+				C459DE236D5427439FF68E00 /* Models */,
+				D98F2EDBB38E2574207A5F26 /* Resources */,
+				A23359509CC0B4B018C17F2D /* Services */,
+				EF324ABBB0363370D77C9A16 /* Views */,
+			);
+			path = ContractManager;
+			sourceTree = "<group>";
+		};
+		9B0E31FD03D8573E29A801D7 = {
+			isa = PBXGroup;
+			children = (
+				7066178BE483817D1F9B956F /* ContractManager */,
+				1ECE8B9652A616374F237CA8 /* Frameworks */,
+				54C16F1A677142B8DE58A028 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A23359509CC0B4B018C17F2D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				79DCCC8ECBC903B195B7D0BE /* ContractInfoExtractor.swift */,
+				2DFB9F6D38645AE309EC8E88 /* DocumentParserService.swift */,
+				DC62106BEAB7DBBC5C716DC9 /* EncryptionService.swift */,
+				6621FCD56C3E1B201E952449 /* FileStorageService.swift */,
+				8446546769E89BEB6B272D62 /* ReminderService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C459DE236D5427439FF68E00 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				63133DEDCC1EF010FEBBAEC3 /* Contract+CoreDataClass.swift */,
+				4C0C975DFF0F1F2DC674780C /* PersistenceController.swift */,
+				F6DE41AA51EBB85F9C38D072 /* Project+CoreDataClass.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D98F2EDBB38E2574207A5F26 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1361946953E585CB70E1C75D /* ContractManager.entitlements */,
+				577F4EB1C347375C0BB33CE5 /* Info.plist */,
+				054656F963430B11383A52E2 /* ContractModel.xcdatamodeld */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EF324ABBB0363370D77C9A16 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DAEEE85FE34CD45AD8434813 /* ContentView.swift */,
+				09F6977D8356E912FACF5657 /* ContractDetailView.swift */,
+				1BC79D862CDBCD73BDD39F1F /* ImportContractView.swift */,
+				B9560590E0DABD8724ECC196 /* NewProjectView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8E72A35BE6954A7C8BB810F3 /* ContractManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19316956C86915ACF3A44982 /* Build configuration list for PBXNativeTarget "ContractManager" */;
+			buildPhases = (
+				26A659908E1A3C25ED3178D3 /* Sources */,
+				E24F51D837A2389FBCD14C4A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ContractManager;
+			packageProductDependencies = (
+			);
+			productName = ContractManager;
+			productReference = 8AF41907C370FC39A91794AC /* ContractManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		762010710004097295D96F25 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8E72A35BE6954A7C8BB810F3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 77AACD77766E687F82C955C9 /* Build configuration list for PBXProject "ContractManager" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9B0E31FD03D8573E29A801D7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 54C16F1A677142B8DE58A028 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8E72A35BE6954A7C8BB810F3 /* ContractManager */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26A659908E1A3C25ED3178D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26EB536488A5093867D5A07F /* ContentView.swift in Sources */,
+				54EFBC83C8622CB78223C682 /* Contract+CoreDataClass.swift in Sources */,
+				1F112ED1516BF025DCA05116 /* ContractDetailView.swift in Sources */,
+				AF1C9C1F5B2FC65AA945980E /* ContractInfoExtractor.swift in Sources */,
+				00C27D919F2E17861785D92C /* ContractManagerApp.swift in Sources */,
+				A867551F245FCDDC32D3F6B7 /* ContractModel.xcdatamodeld in Sources */,
+				EA2377ABB5B0D8B84B5ACC0B /* DocumentParserService.swift in Sources */,
+				C90B47EEC894CDFACD6FBC53 /* EncryptionService.swift in Sources */,
+				4D857C30A2D4DEA8A884AE21 /* FileStorageService.swift in Sources */,
+				C1B013D2421417D00CCFA39B /* ImportContractView.swift in Sources */,
+				EE759E45F97D981C4DD01DF2 /* NewProjectView.swift in Sources */,
+				011D6CC0D60084C2FAEEF8AC /* PersistenceController.swift in Sources */,
+				42E60A38B95665B3C3B9E554 /* Project+CoreDataClass.swift in Sources */,
+				AA97D4031B455D703554D122 /* ReminderService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		02405900F89AA4032D46DB1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ContractManager/Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = ContractManager;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		1D6A7F0E76CF7898BE7819E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ContractManager/Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = ContractManager;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		892291B7EF6E75C826F7AB23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ContractManager/Resources/ContractManager.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = ContractManager/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.contractmanager.ContractManager;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		970A4BFA2F1E85B162ECC981 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ContractManager/Resources/ContractManager.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = ContractManager/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.contractmanager.ContractManager;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19316956C86915ACF3A44982 /* Build configuration list for PBXNativeTarget "ContractManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				970A4BFA2F1E85B162ECC981 /* Debug */,
+				892291B7EF6E75C826F7AB23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		77AACD77766E687F82C955C9 /* Build configuration list for PBXProject "ContractManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D6A7F0E76CF7898BE7819E7 /* Debug */,
+				02405900F89AA4032D46DB1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		054656F963430B11383A52E2 /* ContractModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				97987B18FFC4F431742F88E0 /* ContractModel.xcdatamodel */,
+			);
+			currentVersion = 97987B18FFC4F431742F88E0 /* ContractModel.xcdatamodel */;
+			path = ContractModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 762010710004097295D96F25 /* Project object */;
+}

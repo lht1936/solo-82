@@ -2,6 +2,10 @@ import SwiftUI
 import CoreData
 import UniformTypeIdentifiers
 
+extension UTType {
+    static let docx = UTType(filenameExtension: "docx")!
+}
+
 struct ImportContractView: View {
     @Environment(\.managedObjectContext) private var viewContext
     @Environment(\.dismiss) private var dismiss
@@ -71,7 +75,6 @@ struct ImportContractView: View {
                 }
             }
             .navigationTitle("导入合同")
-            .navigationBarTitleDisplayMode(.inline)
         }
         .frame(width: 600, height: 700)
     }

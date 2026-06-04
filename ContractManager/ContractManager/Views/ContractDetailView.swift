@@ -305,7 +305,18 @@ struct ContractPreviewView: View {
                    let pdfDocument = PDFDocument(data: fileData) {
                     PDFKitView(document: pdfDocument)
                 } else {
-                    ContentUnavailableView("无法预览", systemImage: "eye.slash", description: Text("文件损坏或格式不支持"))
+                    VStack(spacing: 12) {
+                        Spacer()
+                        Image(systemName: "eye.slash")
+                            .font(.system(size: 50))
+                            .foregroundColor(.secondary)
+                        Text("无法预览")
+                            .font(.title)
+                            .fontWeight(.semibold)
+                        Text("文件损坏或格式不支持")
+                            .foregroundColor(.secondary)
+                        Spacer()
+                    }
                 }
             }
             .toolbar {
@@ -316,7 +327,6 @@ struct ContractPreviewView: View {
                 }
             }
             .navigationTitle(contract.title)
-            .navigationBarTitleDisplayMode(.inline)
         }
         .frame(width: 800, height: 600)
     }
