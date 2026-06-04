@@ -12,6 +12,19 @@ settings:
     MACOSX_DEPLOYMENT_TARGET: "13.0"
     ENABLE_PREVIEWS: YES
     INFOPLIST_FILE: ContractManager/Resources/Info.plist
+    SWIFT_EMIT_LOC_STRINGS: NO
+    COPY_PHASE_STRIP: NO
+    STRIP_INSTALLED_PRODUCT: NO
+  debug:
+    DEBUG_INFORMATION_FORMAT: dwarf
+    ENABLE_HARDENED_RUNTIME: NO
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    AD_HOC_CODE_SIGNING_ALLOWED: YES
+  release:
+    DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+    ENABLE_HARDENED_RUNTIME: YES
 
 targets:
   ContractManager:
@@ -27,6 +40,8 @@ targets:
         CODE_SIGN_ENTITLEMENTS: ContractManager/Resources/ContractManager.entitlements
         CODE_SIGN_STYLE: Automatic
         DEVELOPMENT_TEAM: ""
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        OTHER_CODE_SIGN_FLAGS: "--deep"
     dependencies:
       - sdk: PDFKit.framework
       - sdk: Vision.framework
