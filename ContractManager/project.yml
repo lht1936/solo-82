@@ -1,0 +1,36 @@
+name: ContractManager
+options:
+  bundleIdPrefix: com.contractmanager
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    PRODUCT_NAME: ContractManager
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    ENABLE_PREVIEWS: YES
+    INFOPLIST_FILE: ContractManager/Resources/Info.plist
+
+targets:
+  ContractManager:
+    type: application
+    platform: macOS
+    sources:
+      - ContractManager
+    resources:
+      - ContractManager/Resources/ContractModel.xcdatamodeld
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.contractmanager.ContractManager
+        CODE_SIGN_ENTITLEMENTS: ContractManager/Resources/ContractManager.entitlements
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - sdk: PDFKit.framework
+      - sdk: Vision.framework
+      - sdk: UserNotifications.framework
+      - sdk: CoreData.framework
+      - sdk: Security.framework
+      - sdk: CryptoKit.framework
